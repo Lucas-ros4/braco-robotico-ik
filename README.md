@@ -97,10 +97,3 @@ Ao carregar um arquivo, a interface valida cada passo e avisa qual está errado.
 
 ---
 
-
-
----
-
-## Licença
-
-_Escolha uma licença (por exemplo, MIT) e adicione o arquivo `LICENSE`._
