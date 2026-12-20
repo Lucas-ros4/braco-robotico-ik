@@ -9,14 +9,9 @@ Controle um braço robótico de 3 eixos + garra por uma interface gráfica simpl
 
 ---
 
-## Demonstração
+## Demonstração em vídeo
 
-> 🎥 **Vídeo em breve**
-
-<!-- 
-[![Assista à demonstração](docs/thumb.png)](https://www.youtube.com/watch?v=SEU_VIDEO)
--->
-
+[![Assista à demonstração](docs/thumb.png)](https://youtu.be/7UMcROLQy5k)
 ---
 
 ## Recursos
